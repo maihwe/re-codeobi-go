@@ -23,16 +23,16 @@ import (
 //		}
 //		return strings.Join(s, " ")
 //	}
-func isPunctuation(s string) bool {
-	return strings.ContainsAny(s, ".,;:!")
-}
+// func isPunctuation(s string) bool {
+// 	return strings.ContainsAny(s, ".,;:!")
+// }
 
-func main() {
-	//fmt.Println(upperN([]string{"hello", "world", "golang"}, 2))
-	//fmt.Println(punc(","))
-	//fmt.Println(punc("."))
-	//fmt.Println(punc("a"))
-	fmt.Println(isPunctuation(","))
-	fmt.Println(isPunctuation("."))
-	fmt.Println(isPunctuation("a"))
-}
+// func main() {
+// 	//fmt.Println(upperN([]string{"hello", "world", "golang"}, 2))
+// 	//fmt.Println(punc(","))
+// 	//fmt.Println(punc("."))
+// 	//fmt.Println(punc("a"))
+// 	fmt.Println(isPunctuation(","))
+// 	fmt.Println(isPunctuation("."))
+// 	fmt.Println(isPunctuation("a"))
+// }
